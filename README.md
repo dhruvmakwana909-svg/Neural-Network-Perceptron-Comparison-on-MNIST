@@ -6,7 +6,7 @@ This project explores and compares classic and neural approaches for image class
  Preprocesses images (reshape + normalize)
  Implements a from-scratch perceptron class (no built-in model)
  Trains perceptron on 784-D image features
- Applies PCA to compress 784 → 2 and visualizes decision boundary 📊
+ Applies PCA to compress 784 → 2 and visualizes decision boundary 
  Uses neural model MLPClassifier for deeper learning
  Generates activation graphs for:
 
